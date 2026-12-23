@@ -2,7 +2,9 @@
 
 Les bibliothèques et les mosquées de Paris les plus proches l'une de l'autre, à pied. Site pour téléphone.
 
-## Mise en ligne (Cloudflare Pages)
+## Mise en ligne (Cloudflare)
+
+En Worker : `npx wrangler deploy`, tout est dans `wrangler.jsonc`. En Pages :
 
 - Commande de build : aucune
 - Dossier de sortie : `public`
