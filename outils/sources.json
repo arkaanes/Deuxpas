@@ -1,0 +1,1186 @@
+{
+ "pages": {
+  "17": "https://www.paris.fr/lieux/bibliotheque-de-l-hotel-de-ville-bhdv-17",
+  "16": "https://www.paris.fr/lieux/bibliotheque-historique-de-la-ville-de-paris-bhvp-16",
+  "18": "https://www.paris.fr/lieux/bibliotheque-forney-18",
+  "3371": "https://www.paris.fr/lieux/bibliotheque-du-cinema-francois-truffaut-3371",
+  "3": "https://www.paris.fr/lieux/bibliotheque-arthur-rimbaud-3",
+  "2883": "https://www.paris.fr/lieux/mediatheque-musicale-de-paris-christiane-eda-pierre-2883",
+  "16634": "https://www.paris.fr/lieux/mediatheque-de-la-canopee-16634",
+  "1682": "https://www.paris.fr/lieux/bibliotheque-buffon-1682",
+  "2879": "https://www.paris.fr/lieux/bibliotheque-des-litteratures-policieres-bilipo-2879",
+  "2882": "https://www.paris.fr/lieux/bibliotheque-l-heure-joyeuse-2882",
+  "1691": "https://www.paris.fr/lieux/bibliotheque-andre-malraux-1691",
+  "1693": "https://www.paris.fr/lieux/bibliotheque-saint-simon-1693",
+  "1704": "https://www.paris.fr/lieux/bibliotheque-jean-d-ormesson-1704",
+  "1694": "https://www.paris.fr/lieux/bibliotheque-agustina-bessa-luis-1694",
+  "1711": "https://www.paris.fr/lieux/bibliotheque-valeyre-1711",
+  "1719": "https://www.paris.fr/lieux/bibliotheque-drouot-1719",
+  "8695": "https://www.paris.fr/lieux/mediatheque-francoise-sagan-8695",
+  "1722": "https://www.paris.fr/lieux/bibliotheque-francois-villon-1722",
+  "1721": "https://www.paris.fr/lieux/bibliotheque-claire-bretecher-1721",
+  "1723": "https://www.paris.fr/lieux/bibliotheque-toni-morrison-1723",
+  "1724": "https://www.paris.fr/lieux/mediatheque-violette-leduc-1724",
+  "1726": "https://www.paris.fr/lieux/mediatheque-helene-berr-1726",
+  "1725": "https://www.paris.fr/lieux/bibliotheque-saint-eloi-1725",
+  "1727": "https://www.paris.fr/lieux/bibliotheque-jeunesse-diderot-1727",
+  "1728": "https://www.paris.fr/lieux/mediatheque-jean-pierre-melville-1728",
+  "1756": "https://www.paris.fr/lieux/bibliotheque-marguerite-durand-bmd-1756",
+  "20602": "https://www.paris.fr/lieux/mediatheque-virginia-woolf-20602",
+  "1730": "https://www.paris.fr/lieux/bibliotheque-glaciere-marina-tsvetaieva-1730",
+  "1729": "https://www.paris.fr/lieux/bibliotheque-italie-1729",
+  "1733": "https://www.paris.fr/lieux/bibliotheque-georges-brassens-1733",
+  "1732": "https://www.paris.fr/lieux/bibliotheque-aime-cesaire-1732",
+  "19532": "https://www.paris.fr/lieux/bibliotheque-benoite-groult-19532",
+  "1734": "https://www.paris.fr/lieux/bibliotheque-andree-chedid-1734",
+  "6218": "https://www.paris.fr/lieux/mediatheque-marguerite-yourcenar-6218",
+  "1737": "https://www.paris.fr/lieux/bibliotheque-germaine-tillion-1737",
+  "2880": "https://www.paris.fr/lieux/bibliotheque-du-tourisme-et-des-voyages-germaine-tillion-btv-2880",
+  "1739": "https://www.paris.fr/lieux/bibliotheque-des-batignolles-1739",
+  "1741": "https://www.paris.fr/lieux/mediatheque-edmond-rostand-1741",
+  "1740": "https://www.paris.fr/lieux/bibliotheque-colette-vivier-1740",
+  "1742": "https://www.paris.fr/lieux/bibliotheque-robert-sabatier-1742",
+  "1744": "https://www.paris.fr/lieux/bibliotheque-goutte-d-or-1744",
+  "8693": "https://www.paris.fr/lieux/bibliotheque-vaclav-havel-8693",
+  "1743": "https://www.paris.fr/lieux/bibliotheque-maurice-genevoix-1743",
+  "1745": "https://www.paris.fr/lieux/bibliotheque-jacqueline-de-romilly-1745",
+  "20205": "https://www.paris.fr/lieux/mediatheque-james-baldwin-20205",
+  "6280": "https://www.paris.fr/lieux/bibliotheque-claude-levi-strauss-6280",
+  "6277": "https://www.paris.fr/lieux/bibliotheque-benjamin-rabier-6277",
+  "1747": "https://www.paris.fr/lieux/bibliotheque-herge-1747",
+  "1749": "https://www.paris.fr/lieux/bibliotheque-astrid-lindgren-1749",
+  "1748": "https://www.paris.fr/lieux/bibliotheque-jacqueline-dreyfus-weill-1748",
+  "1752": "https://www.paris.fr/lieux/mediatheque-marguerite-duras-1752",
+  "6320": "https://www.paris.fr/lieux/bibliotheque-louise-michel-6320",
+  "1754": "https://www.paris.fr/lieux/bibliotheque-oscar-wilde-1754",
+  "1753": "https://www.paris.fr/lieux/bibliotheque-maryse-conde-1753",
+  "1750": "https://www.paris.fr/lieux/bibliotheque-naguib-mahfouz-1750",
+  "19114": "https://www.paris.fr/lieux/bibliotheque-assia-djebar-19114",
+  "1736": "https://www.paris.fr/lieux/bibliotheque-gutenberg-1736",
+  "6094": "https://www.paris.fr/lieux/bibliotheque-louise-walser-gaillard-6094",
+  "6620": "https://www.paris.fr/lieux/bibliotheque-de-la-maison-paris-nature-6620",
+  "1668": "https://www.paris.fr/lieux/bibliotheque-mohammed-arkoun-1668",
+  "1735": "https://www.paris.fr/lieux/bibliotheque-vaugirard-1735",
+  "1738": "https://www.paris.fr/lieux/bibliotheque-musset-1738",
+  "1664": "https://www.paris.fr/lieux/bibliotheque-charlotte-delbo-1664",
+  "1665": "https://www.paris.fr/lieux/bibliotheque-marguerite-audoux-1665",
+  "1672": "https://www.paris.fr/lieux/bibliotheque-rainer-maria-rilke-1672",
+  "1692": "https://www.paris.fr/lieux/bibliotheque-amelie-1692",
+  "6309": "https://www.paris.fr/lieux/bibliotheque-jeunesse-mortier-6309",
+  "ciup": "https://affluences.com/fr/sites/ciup",
+  "vil": "https://affluences.com/fr/sites/villemin",
+  "bic": "https://affluences.com/fr/sites/bichat",
+  "gm": "https://affluences.com/fr/sites/bgm"
+ },
+ "fixes": {
+  "bsg": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-06-27",
+     [
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      []
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-24",
+     "2027-01-03",
+     {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": []
+     }
+    ]
+   ]
+  },
+  "barbe": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-06-20",
+     [
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      []
+     ]
+    ],
+    [
+     "2027-06-21",
+     "2027-07-10",
+     [
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      []
+     ]
+    ],
+    [
+     "2027-07-11",
+     "2027-08-29",
+     [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-23",
+     "2027-01-03",
+     {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": []
+     }
+    ]
+   ]
+  },
+  "bpi": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-08-31",
+     [
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ]
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-24",
+     "2026-12-24",
+     {
+      "3": [
+       [
+        720,
+        1140
+       ]
+      ]
+     }
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31",
+     {
+      "3": [
+       [
+        720,
+        1140
+       ]
+      ]
+     }
+    ],
+    [
+     "2026-12-25",
+     "2026-12-25",
+     {
+      "4": [
+       [
+        720,
+        1320
+       ]
+      ]
+     }
+    ],
+    [
+     "2027-01-01",
+     "2027-01-01",
+     {
+      "4": [
+       [
+        720,
+        1320
+       ]
+      ]
+     }
+    ]
+   ],
+   "f": [
+    [
+     660,
+     1320
+    ]
+   ]
+  },
+  "bnf": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-08-31",
+     [
+      [],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ]
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-24",
+     "2026-12-24",
+     {
+      "3": [
+       [
+        600,
+        900
+       ]
+      ]
+     }
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31",
+     {
+      "3": [
+       [
+        600,
+        900
+       ]
+      ]
+     }
+    ],
+    [
+     "2026-12-25",
+     "2026-12-25",
+     {
+      "4": []
+     }
+    ],
+    [
+     "2027-01-01",
+     "2027-01-01",
+     {
+      "4": []
+     }
+    ]
+   ]
+  },
+  "ovale": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-08-31",
+     [
+      [],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ]
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-24",
+     "2026-12-24",
+     {
+      "3": [
+       [
+        600,
+        900
+       ]
+      ]
+     }
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31",
+     {
+      "3": [
+       [
+        600,
+        900
+       ]
+      ]
+     }
+    ],
+    [
+     "2026-12-25",
+     "2026-12-25",
+     {
+      "4": []
+     }
+    ],
+    [
+     "2027-01-01",
+     "2027-01-01",
+     {
+      "4": []
+     }
+    ]
+   ]
+  },
+  "maz": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-06-30",
+     [
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      []
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-24",
+     "2027-01-02",
+     {
+      "0": null,
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null
+     }
+    ]
+   ]
+  },
+  "ciup": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-06-14",
+     [
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ]
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-28",
+     "2027-01-03",
+     {
+      "0": null,
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null
+     }
+    ]
+   ]
+  },
+  "csi": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-08-31",
+     [
+      [],
+      [
+       [
+        720,
+        1125
+       ]
+      ],
+      [
+       [
+        720,
+        1125
+       ]
+      ],
+      [
+       [
+        720,
+        1125
+       ]
+      ],
+      [
+       [
+        720,
+        1125
+       ]
+      ],
+      [
+       [
+        720,
+        1125
+       ]
+      ],
+      [
+       [
+        720,
+        1125
+       ]
+      ]
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-24",
+     "2026-12-24",
+     {
+      "3": [
+       [
+        720,
+        990
+       ]
+      ]
+     }
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31",
+     {
+      "3": [
+       [
+        720,
+        990
+       ]
+      ]
+     }
+    ],
+    [
+     "2026-12-25",
+     "2026-12-25",
+     {
+      "4": []
+     }
+    ],
+    [
+     "2027-01-01",
+     "2027-01-01",
+     {
+      "4": []
+     }
+    ]
+   ]
+  },
+  "ima": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-08-31",
+     [
+      [],
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ]
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2027-05-01",
+     "2027-05-01",
+     {
+      "5": []
+     }
+    ]
+   ],
+   "f": [
+    [
+     780,
+     1140
+    ]
+   ]
+  },
+  "cine": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-07-31",
+     [
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [],
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1110
+       ]
+      ],
+      []
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-24",
+     "2026-12-24",
+     {
+      "3": [
+       [
+        780,
+        960
+       ]
+      ]
+     }
+    ],
+    [
+     "2026-12-25",
+     "2026-12-25",
+     {
+      "4": []
+     }
+    ],
+    [
+     "2026-12-26",
+     "2026-12-26",
+     {
+      "5": []
+     }
+    ],
+    [
+     "2026-12-28",
+     "2027-01-02",
+     {
+      "0": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null
+     }
+    ]
+   ]
+  },
+  "branly": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-07-31",
+     [
+      [],
+      [
+       [
+        630,
+        1140
+       ]
+      ],
+      [
+       [
+        630,
+        1140
+       ]
+      ],
+      [
+       [
+        630,
+        1200
+       ]
+      ],
+      [
+       [
+        630,
+        1140
+       ]
+      ],
+      [
+       [
+        630,
+        1140
+       ]
+      ],
+      []
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-24",
+     "2026-12-24",
+     {
+      "3": null
+     }
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31",
+     {
+      "3": null
+     }
+    ]
+   ]
+  },
+  "alp": {
+   "p": [
+    [
+     "2026-12-01",
+     "2027-06-30",
+     [
+      [],
+      [
+       [
+        600,
+        1260
+       ]
+      ],
+      [
+       [
+        600,
+        1260
+       ]
+      ],
+      [
+       [
+        600,
+        1140
+       ]
+      ],
+      [
+       [
+        600,
+        1140
+       ]
+      ],
+      [
+       [
+        600,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ]
+     ]
+    ]
+   ],
+   "e": [
+    [
+     "2026-12-23",
+     "2026-12-23",
+     {
+      "2": [
+       [
+        600,
+        1140
+       ]
+      ]
+     }
+    ],
+    [
+     "2026-12-24",
+     "2027-01-01",
+     {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": []
+     }
+    ]
+   ]
+  },
+  "1738": {
+   "e": [
+    [
+     "2026-12-19",
+     "2027-01-03",
+     {
+      "0": null,
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null
+     }
+    ]
+   ]
+  },
+  "6309": {
+   "e": [
+    [
+     "2026-12-19",
+     "2027-01-03",
+     {
+      "0": null,
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null
+     }
+    ]
+   ]
+  },
+  "6620": {
+   "e": [
+    [
+     "2026-12-19",
+     "2027-01-03",
+     {
+      "0": null,
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null
+     }
+    ]
+   ]
+  },
+  "1693": {
+   "e": [
+    [
+     "2026-12-22",
+     "2027-01-02",
+     {
+      "1": [
+       [
+        720,
+        1080
+       ]
+      ],
+      "2": [
+       [
+        720,
+        1080
+       ]
+      ],
+      "3": [
+       [
+        720,
+        1020
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "vil": {
+   "e": [
+    [
+     "2026-12-19",
+     "2027-01-03",
+     {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": []
+     }
+    ]
+   ]
+  },
+  "bic": {
+   "e": [
+    [
+     "2026-12-19",
+     "2027-01-03",
+     {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": []
+     }
+    ]
+   ]
+  },
+  "gm": {
+   "e": [
+    [
+     "2026-12-19",
+     "2027-01-03",
+     {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": []
+     }
+    ]
+   ]
+  },
+  "6094": {
+   "e": [
+    [
+     "2026-12-29",
+     "2026-12-29",
+     {
+      "1": null
+     }
+    ],
+    [
+     "2026-12-30",
+     "2026-12-30",
+     {
+      "2": null
+     }
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31",
+     {
+      "3": null
+     }
+    ],
+    [
+     "2027-01-02",
+     "2027-01-02",
+     {
+      "5": null
+     }
+    ]
+   ]
+  }
+ }
+}
