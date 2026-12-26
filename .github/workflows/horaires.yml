@@ -1,10 +1,13 @@
 name: Horaires des bibliothèques
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "7,37 5-17 * * *"
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: horaires
+  cancel-in-progress: false
 jobs:
   relire:
     runs-on: ubuntu-latest

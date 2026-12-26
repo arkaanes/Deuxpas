@@ -99,3 +99,4 @@ svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-wi
 #sem div span:first-child::first-letter{text-transform:uppercase}
 @media(min-width:760px){#haut{width:408px;right:auto}#feuille{left:0;top:0;right:auto;width:408px;height:100%;padding-top:126px;border-radius:0;transform:none}#poignee{display:none}#moi{left:calc(100vw - 72px);right:auto;top:auto;bottom:24px}#osm{left:420px;top:auto;bottom:8px;white-space:nowrap}#haut{z-index:3}#quand{position:relative}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.avis{margin:12px 18px 0!important;padding:11px 14px;border-radius:14px;background:light-dark(#fdeeda,#4a3a22);color:light-dark(#5a3a08,#ffdfae);font-size:15px}

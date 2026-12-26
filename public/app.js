@@ -110,6 +110,7 @@ const fiche = () => {
   if (b) {
     const h = plages(b, J) || [], nom = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', timeZone: 'UTC' });
     $('fiche').innerHTML = `${FERMER}<div class="t"><h2>${b.n}</h2><p>Bibliothèque, ${ord(b.a)}</p><p>${etat(b).s}</p></div>
+    ${H.b[b.id]?.a ? `<p class="avis">${H.b[b.id].a.replace(/[<>&]/g, '')}</p>` : ''}
     <div class="act">${lien(maps(adB(b), 'transit'), I.aller + 'Itinéraire', 'p')}${lien(b.u, I.web + 'Site')}</div>
     <h3>Mosquées à pied</h3>${b.r.slice(0, 4).map(r => `<button class="ch" data-b="${b.id}" data-m="${r.m.id}" aria-pressed="${r.m === m}"><i></i><span>${r.m.n}<small>${r.m.ad}, ${ville(r.m)}</small></span><em>${r.min} min</em></button>` + (r.m !== m ? '' :
       `<div class="sal">${salat(J).map(p => { const ok = h.some(([x, y]) => p.t >= x && p.t < y); return `<div class="${ok ? '' : 'non'}">${p.n}<b>${p.s}</b>${ok ? `<em>pars ${hm(p.t - r.min)}</em>` : ''}</div>`; }).join('')}</div>
@@ -174,7 +175,9 @@ $('q').addEventListener('input', e => { q = e.target.value; $('vider').hidden = 
 $('q').addEventListener('keydown', e => { if (e.key === 'Enter') { e.target.blur(); caler(1); montrer(); } });
 $('vider').addEventListener('click', () => { q = $('q').value = ''; $('vider').hidden = true; liste(); dessin(); if (document.activeElement !== $('q')) caler(0); });
 setInterval(() => { if (live && !g) { const a = J + t; maintenant(); if (a !== J + t) tout(); } }, 15000);
-document.addEventListener('visibilitychange', () => { if (!document.hidden && live) { maintenant(); tout(); } });
+const relire = () => fetch('horaires.json', { cache: 'no-cache' }).then(r => r.json()).then(n => { if (JSON.stringify(n.b) !== JSON.stringify(H.b)) { H.b = n.b; for (const k in memo) delete memo[k]; tout(); } }).catch(() => {});
+setInterval(() => { if (!document.hidden) relire(); }, 600000);
+document.addEventListener('visibilitychange', () => { if (document.hidden) return; if (live) { maintenant(); tout(); } relire(); });
 
 /* ── carte ── */
 const sombre = matchMedia('(prefers-color-scheme:dark)');
