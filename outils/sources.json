@@ -70,7 +70,8 @@
   "ciup": "https://affluences.com/fr/sites/ciup",
   "vil": "https://affluences.com/fr/sites/villemin",
   "bic": "https://affluences.com/fr/sites/bichat",
-  "gm": "https://affluences.com/fr/sites/bgm"
+  "gm": "https://affluences.com/fr/sites/bgm",
+  "museum": "https://affluences.com/fr/sites/museum-national-dhistoire-naturelle/bibliotheque-rdc"
  },
  "fixes": {
   "bsg": {
@@ -1179,6 +1180,53 @@
      {
       "5": null
      }
+    ]
+   ]
+  },
+  "museum": {
+   "p": [
+    [
+     "2026-12-28",
+     "2027-06-30",
+     [
+      [
+       [
+        540,
+        1140
+       ]
+      ],
+      [
+       [
+        780,
+        1140
+       ]
+      ],
+      [
+       [
+        540,
+        1140
+       ]
+      ],
+      [
+       [
+        540,
+        1140
+       ]
+      ],
+      [
+       [
+        540,
+        1140
+       ]
+      ],
+      [
+       [
+        600,
+        1140
+       ]
+      ],
+      []
+     ]
     ]
    ]
   }
