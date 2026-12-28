@@ -71,7 +71,8 @@
   "vil": "https://affluences.com/fr/sites/villemin",
   "bic": "https://affluences.com/fr/sites/bichat",
   "gm": "https://affluences.com/fr/sites/bgm",
-  "museum": "https://affluences.com/fr/sites/museum-national-dhistoire-naturelle/bibliotheque-rdc"
+  "museum": "https://affluences.com/fr/sites/museum-national-dhistoire-naturelle/bibliotheque-rdc",
+  "cine": "https://affluences.com/fr/sites/bib-du-film"
  },
  "fixes": {
   "bsg": {
@@ -849,45 +850,7 @@
      ]
     ]
    ],
-   "e": [
-    [
-     "2026-12-24",
-     "2026-12-24",
-     {
-      "3": [
-       [
-        780,
-        960
-       ]
-      ]
-     }
-    ],
-    [
-     "2026-12-25",
-     "2026-12-25",
-     {
-      "4": []
-     }
-    ],
-    [
-     "2026-12-26",
-     "2026-12-26",
-     {
-      "5": []
-     }
-    ],
-    [
-     "2026-12-28",
-     "2027-01-02",
-     {
-      "0": null,
-      "2": null,
-      "3": null,
-      "4": null,
-      "5": null
-     }
-    ]
-   ]
+   "e": []
   },
   "branly": {
    "p": [
