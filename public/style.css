@@ -35,8 +35,9 @@ svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-wi
 #jours{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 12px}
 #jours button{flex:none;height:44px;min-width:52px;padding:0 12px;border-radius:14px;text-align:center;font-size:15px;color:var(--mut);white-space:nowrap}
 #jours button[aria-pressed=true]{background:var(--bibc);color:var(--bib);font-weight:650}
-#regle{display:flex;align-items:center;gap:14px;padding:8px 20px 0}
+#regle{display:flex;align-items:center;gap:12px;padding:8px 14px 0 20px}
 #heure{font-size:24px;font-weight:700;width:3em}
+#ok{flex:none;height:44px;padding:0 18px;border-radius:22px;background:light-dark(#1a62d6,#8ab6ff);color:light-dark(#fff,#0d2447);font-weight:650}
 #curseur{flex:1;height:44px;margin:0;accent-color:var(--bib)}
 
 #feuille{position:absolute;z-index:2;left:0;right:0;bottom:0;height:calc(100% - var(--sat) - 72px);display:flex;flex-direction:column;background:var(--bg);border-radius:22px 22px 0 0;box-shadow:0 -1px 3px #0b182622,0 -6px 22px #0b182620;transform:translateY(var(--y,70%));transition:transform .34s cubic-bezier(.2,.8,.25,1);will-change:transform}

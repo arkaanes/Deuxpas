@@ -169,6 +169,8 @@ $('puces').addEventListener('click', e => {
   fermerQuand(); tout();
 });
 $('jours').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.d) { J = b.dataset.d; live = false; } else maintenant(); tout(); });
+$('ok').addEventListener('click', fermerQuand);
+F.addEventListener('pointerdown', fermerQuand);
 $('curseur').addEventListener('input', e => { t = +e.target.value; live = false; tout(); });
 $('q').addEventListener('focus', () => { fermerQuand(); if (sel) history.back(); caler(2); });
 $('q').addEventListener('input', e => { q = e.target.value; $('vider').hidden = !q; liste(); $('corps').scrollTop = 0; dessin(); });
